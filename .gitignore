@@ -1,0 +1,9 @@
+# Our gitignore file.
+*.png
+data/
+
+# filter out NFS files
+.nfs*
+
+
+
